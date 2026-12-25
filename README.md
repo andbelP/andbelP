@@ -34,6 +34,7 @@
 - [shared_ptr](https://github.com/andbelP/shared_ptr) — custom `shared_ptr` / `weak_ptr` with reference-counting control block
 - [PortForwarder](https://github.com/andbelP/PortForwarder) — asynchronous TCP port forwarder on Boost.Asio
 - [itmo-oop-csharp](https://github.com/andbelP/itmo-oop-csharp) — ITMO OOP course labs (C#/.NET 10): SOLID, GRASP, design patterns, hexagonal architecture, 5 domain-simulation labs
+- [itmo-computer-architecture](https://github.com/andbelP/itmo-computer-architecture) — ITMO Computer Architecture labs: RISC-V ELF disassembler, IEEE 754 / FP8 emulator, fixed-point library, CPU cache (SystemVerilog), Blowfish circuit (Logisim)
 - [SmartCreditOffice](https://github.com/AlphaHackaton/SmartCreditOffice) — fintech service for entrepreneurs (Alfa-Bank hackathon), team of 3, Spec-Driven Development
 
 #
