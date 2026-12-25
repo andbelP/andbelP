@@ -1,5 +1,5 @@
 <h1 align="center">Hello 👋, I'm Andrey Belousov</h1>
-<h3 align="center">C++ & backend developer · Software Engineering student at ITMO University</h3>
+<h3 align="center">Backend developer · Software Engineering student at ITMO University</h3>
 
 ### 👨‍💻 About Me
 🎯 Focused on modern C++ (C++20/23), systems programming and low-level performance  
