@@ -1,4 +1,4 @@
-<h1 align="center">Hello 👋, I'm Andrei Belousov</h1>
+<h1 align="center">Hello 👋, I'm Andrey Belousov</h1>
 <h3 align="center">C++ & backend developer · Software Engineering student at ITMO University</h3>
 
 ### 👨‍💻 About Me
@@ -40,7 +40,7 @@
 ### 📈 Most Used Languages
 <img src="https://komarev.com/ghpvc/?username=andbelP"/>
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=andbelP&theme=tokyonight)
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=andbelP&theme=tokyonight&layout=compact&langs_count=8&hide=cmake)
 
 #
 
