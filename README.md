@@ -7,8 +7,6 @@
 🧩 Passed the OOP course in C# — SOLID, GRASP, hexagonal architecture  
 🐍 Also write Python: async Telegram & VK bots  
 🏆 Informatics olympiad prize winner · T-Algorithms track B'  
-📫 Reach out to me at [andbel2@bk.ru](mailto:andbel2@bk.ru)  
-
 #
 
 ### 🛠 Tech Stack
