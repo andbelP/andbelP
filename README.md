@@ -1,14 +1,12 @@
 <h1 align="center">Hello 👋, I'm Andrei Belousov</h1>
-<h3 align="center">C++ systems & backend developer · Software Engineering student at ITMO University</h3>
+<h3 align="center">C++ & backend developer · Software Engineering student at ITMO University</h3>
 
 ### 👨‍💻 About Me
 🎯 Focused on modern C++ (C++20/23), systems programming and low-level performance  
 🖥️ Completed ITMO's Computer Architecture course: RISC-V disassembler, CPU cache simulator (SystemVerilog), IEEE 754 / FP8 emulator  
-🧩 Currently taking the OOP course in C# — SOLID, GRASP, hexagonal architecture  
-🐍 Also write Python: async Telegram & VK bots, custom MCP servers for AI agents  
-👯 Open to intern / junior opportunities in C++ backend and systems development  
-🏆 Informatics olympiad prize winner (Belchonok, Gazprom — 2025) · T-Algorithms track B'  
-⚡ Fun fact: my daily driver OS is Fedora Linux  
+🧩 Passed the OOP course in C# — SOLID, GRASP, hexagonal architecture  
+🐍 Also write Python: async Telegram & VK bots  
+🏆 Informatics olympiad prize winner · T-Algorithms track B'  
 📫 Reach out to me at [andbel2@bk.ru](mailto:andbel2@bk.ru)  
 
 #
