@@ -33,6 +33,7 @@
 - [circular_buffer](https://github.com/andbelP/circular_buffer) — STL-compatible allocator-aware ring buffer with raw storage and full iterator set
 - [shared_ptr](https://github.com/andbelP/shared_ptr) — custom `shared_ptr` / `weak_ptr` with reference-counting control block
 - [PortForwarder](https://github.com/andbelP/PortForwarder) — asynchronous TCP port forwarder on Boost.Asio
+- [itmo-oop-csharp](https://github.com/andbelP/itmo-oop-csharp) — ITMO OOP course labs (C#/.NET 10): SOLID, GRASP, design patterns, hexagonal architecture, 5 domain-simulation labs
 - [SmartCreditOffice](https://github.com/AlphaHackaton/SmartCreditOffice) — fintech service for entrepreneurs (Alfa-Bank hackathon), team of 3, Spec-Driven Development
 
 #
