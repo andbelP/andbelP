@@ -38,8 +38,6 @@
 #
 
 ### 📈 Most Used Languages
-<img src="https://komarev.com/ghpvc/?username=andbelP"/>
-
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=andbelP&theme=tokyonight&layout=compact&langs_count=8&hide=cmake)
 
 #
